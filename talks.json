@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T06:03:18.060103+00:00",
-  "total_talks": 10,
+  "last_updated": "2026-11-29T05:20:56.243735+00:00",
+  "total_talks": 7,
   "talks": [
     {
       "title": "Bridging Sociologies in East Asia and Beyond: Tri-University Conference on Family, Work, Culture, and Politics",
@@ -15,18 +15,6 @@
         "Economics"
       ],
       "link": "https://web.socsc.hku.hk/event/rhps-tuc26/"
-    },
-    {
-      "title": "Brown Bag Seminar Series: Messy Jobs and the Great Compression: Rethinking the Organization of Work",
-      "institution": "HKU",
-      "department": "Faculty of Social Sciences",
-      "date": "November 25, 2026, 12:00 nn - 13:30 pm",
-      "speaker": "Prof. Jin Li",
-      "description": "Prof. Jin Li (Zhang Yonghong Professor in Economics and Strategy, Director, Centre for AI, Management and Organization, The University of Hong Kong)",
-      "disciplines": [
-        "Economics"
-      ],
-      "link": "https://web.socsc.hku.hk/event/brown-bag-seminar-series-messy-jobs-and-the-great-compression-rethinking-the-organization-of-work/"
     },
     {
       "title": "The Dialogue Series: Lunch and Learn – Social Impact Careers",
@@ -101,30 +89,6 @@
         "Economics"
       ],
       "link": "https://sosc.hkust.edu.hk/events/seminar-two-person-occupations-and-gender-economic-inequality"
-    },
-    {
-      "title": "Seminar - From Office to Oversight: Career-Capped Elites and Legislative Capacity",
-      "institution": "HKUST",
-      "department": "Division of Social Science",
-      "date": "25 November 2026",
-      "speaker": "",
-      "description": "Venue: Room 3401 (Lift 2 or Lifts 17-18), 3/F Academic Building",
-      "disciplines": [
-        "Geography & Urban Planning"
-      ],
-      "link": "https://sosc.hkust.edu.hk/events/seminar-office-oversight-career-capped-elites-and-legislative-capacity"
-    },
-    {
-      "title": "Roundtable Dialogue: Belt and Road Leadership: Empowering Youth for Global Connectivity",
-      "institution": "EdUHK",
-      "department": "Department of Social Sciences and Policy Studies",
-      "date": "25 November 2026, 14:00-16:00",
-      "speaker": "",
-      "description": "Venue: MP-16/F-02A+02B EdUHK West Kowloon Study Centre (Museum Drive)",
-      "disciplines": [
-        "General Social Science"
-      ],
-      "link": "https://www.eduhk.hk/ssps/news-events/events/roundtable-dialogue-belt-and-road-leadership-empowering-youth-global"
     }
   ]
 }
