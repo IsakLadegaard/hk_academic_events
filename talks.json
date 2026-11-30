@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-11-29T05:20:56.243735+00:00",
+  "last_updated": "2026-11-30T05:57:42.908726+00:00",
   "total_talks": 7,
   "talks": [
+    {
+      "title": "Gender Socialization across Societies: Parental Status, Household Division of Labor, and Adolescents’ Gender Attitudes",
+      "institution": "HKU",
+      "department": "Faculty of Social Sciences",
+      "date": "December 9, 2026, 11:00 am - 12:00 nn",
+      "speaker": "Prof. Xiaowen Zhu",
+      "description": "Prof. Xiaowen Zhu (Department of Sociology, School of Humanities and Social Sciences at Xi’an Jiaotong University, Institute for Empirical Social Science)",
+      "disciplines": [
+        "Sociology",
+        "Economics"
+      ],
+      "link": "https://web.socsc.hku.hk/event/gender-socialization-across-societies-parental-status-household-division-of-labor-and-adolescents-gender-attitudes/"
+    },
     {
       "title": "Bridging Sociologies in East Asia and Beyond: Tri-University Conference on Family, Work, Culture, and Politics",
       "institution": "HKU",
@@ -39,18 +52,6 @@
         "General Social Science"
       ],
       "link": "https://web.socsc.hku.hk/event/foss-alumni-reunion-cum-christmas-celebration-2026/"
-    },
-    {
-      "title": "Knowledge Exchange Seminar Series: The AI and Suicide Prevention – Challenges and Opportunities",
-      "institution": "HKU",
-      "department": "Faculty of Social Sciences",
-      "date": "November 26, 2026, 6:30 – 7:30pm",
-      "speaker": "Professor Paul S. F. Yip",
-      "description": "Professor Paul S. F. Yip (Professor, Chair of Population Health, HKJC Centre for Suicide Research and Prevention, The University of Hong Kong)",
-      "disciplines": [
-        "General Social Science"
-      ],
-      "link": "https://web.socsc.hku.hk/event/ke-aspco/"
     },
     {
       "title": "SGSD Seminar “Embedded Differentiation: Generative AI Exposure and Occupational Structure in China” by Prof. Yuxiao WU, Nanjing University",
