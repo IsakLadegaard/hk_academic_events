@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01T14:01:48.490706+00:00",
-  "total_talks": 7,
+  "last_updated": "2026-12-02T19:55:21.660220+00:00",
+  "total_talks": 9,
   "talks": [
     {
       "title": "Gender Socialization across Societies: Parental Status, Household Division of Labor, and Adolescents’ Gender Attitudes",
@@ -52,6 +52,31 @@
         "General Social Science"
       ],
       "link": "https://web.socsc.hku.hk/event/foss-alumni-reunion-cum-christmas-celebration-2026/"
+    },
+    {
+      "title": "SOCIOLOGY@CUHK Seminar Series “School Disruption, Educational Exclusion, and Children’s Development and Learning in Low- and Middle-Income Countries” by Prof. Emily HANNUM, University of Pennsylvania",
+      "institution": "CUHK",
+      "department": "Department of Sociology",
+      "date": "08 December 2026 (Tuesday), 1430 - 16:00 pm",
+      "speaker": "Prof. Emily HANNUM",
+      "description": "Associate Dean for the Social Sciences, Professor of Sociology, University of Pennsylvania",
+      "disciplines": [
+        "Sociology"
+      ],
+      "link": "https://www.soc.cuhk.edu.hk/event/dec-8-sociologycuhk-seminar-series-school-disruption-educational-exclusion-and-childrens-development-and-learning-in-low-and-middle-income-countries-by-prof-emily-hannum-university-of-pe/"
+    },
+    {
+      "title": "[CSSL@CUHK Webinar] Is AI Eating Computational Social Science?",
+      "institution": "CUHK",
+      "department": "Department of Sociology",
+      "date": "16 December 2026 (Wednesday), 0930 - 11:00 am",
+      "speaker": "Prof. Cuihua (Cindy) SHEN",
+      "description": "Professor, Department of Communication, University of California, Davis",
+      "disciplines": [
+        "Media & Communication",
+        "Interdisciplinary/Computational Social Science"
+      ],
+      "link": "https://www.soc.cuhk.edu.hk/event/dec-16-csslcuhk-webinar-is-ai-eating-computational-social-science/"
     },
     {
       "title": "CCFS Seminar “From Shanghai Rush to Singapore Fever: The Political Economy of Talent Migration in Asia” by Prof. Shaohua ZHAN, Nanyang Technological University",
