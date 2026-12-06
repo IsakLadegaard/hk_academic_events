@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T05:51:17.691690+00:00",
-  "total_talks": 8,
+  "last_updated": "2026-12-06T05:34:35.084209+00:00",
+  "total_talks": 9,
   "talks": [
     {
       "title": "Gender Socialization across Societies: Parental Status, Household Division of Labor, and Adolescents’ Gender Attitudes",
@@ -103,6 +103,18 @@
         "Political Science & Public Admin"
       ],
       "link": "https://sosc.hkust.edu.hk/events/book-talk-domination-and-mobilization-rise-and-fall-political-parties-chinas-republican-era"
+    },
+    {
+      "title": "Department of Social Sciences and Policy Studies Departmental Research Seminar",
+      "institution": "EdUHK",
+      "department": "Department of Social Sciences and Policy Studies",
+      "date": "14 December 2026, 10:30 -12:00",
+      "speaker": "",
+      "description": "Venue: B2-1/F-37",
+      "disciplines": [
+        "Political Science & Public Admin"
+      ],
+      "link": "https://www.eduhk.hk/ssps/news-events/events/department-social-sciences-and-policy-studies-departmental-research-seminar"
     }
   ]
 }
