@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13T11:27:37.421245+00:00",
-  "total_talks": 5,
+  "last_updated": "2026-12-14T12:12:34.040228+00:00",
+  "total_talks": 3,
   "talks": [
     {
       "title": "The Dialogue Series: Lunch and Learn – Social Impact Careers",
@@ -15,18 +15,6 @@
       "link": "https://web.socsc.hku.hk/event/the-dialogue-series-lunch-and-learn-social-impact-careers/"
     },
     {
-      "title": "FOSS Alumni Reunion cum Christmas Celebration 2026",
-      "institution": "HKU",
-      "department": "Faculty of Social Sciences",
-      "date": "December 10, 2026 (Thursday), 7:00 – 9:30pm",
-      "speaker": "",
-      "description": "Venue: Pier 7 Café & Bar Upper Deck, Pier 7 (Star Ferry) Central",
-      "disciplines": [
-        "General Social Science"
-      ],
-      "link": "https://web.socsc.hku.hk/event/foss-alumni-reunion-cum-christmas-celebration-2026/"
-    },
-    {
       "title": "[CSSL@CUHK Webinar] Is AI Eating Computational Social Science?",
       "institution": "CUHK",
       "department": "Department of Sociology",
@@ -38,20 +26,6 @@
         "Interdisciplinary/Computational Social Science"
       ],
       "link": "https://www.soc.cuhk.edu.hk/event/dec-16-csslcuhk-webinar-is-ai-eating-computational-social-science/"
-    },
-    {
-      "title": "CCFS Seminar “From Shanghai Rush to Singapore Fever: The Political Economy of Talent Migration in Asia” by Prof. Shaohua ZHAN, Nanyang Technological University",
-      "institution": "CUHK",
-      "department": "Department of Sociology",
-      "date": "10 December 2026 (Thursday), 1430 - 16:00 pm",
-      "speaker": "Prof. Shaohua Zhan",
-      "description": "Head and Associate Professor of the Sociology Division, School of Social Sciences,  Nanyang Technological University, Singapore",
-      "disciplines": [
-        "Sociology",
-        "Political Science & Public Admin",
-        "Economics"
-      ],
-      "link": "https://www.soc.cuhk.edu.hk/event/dec-10-ccfs-seminar-from-shanghai-rush-to-singapore-fever-the-political-economy-of-talent-migration-in-asia-by-prof-shaohua-zhan-nanyang-technological-university/"
     },
     {
       "title": "Department of Social Sciences and Policy Studies Departmental Research Seminar",
