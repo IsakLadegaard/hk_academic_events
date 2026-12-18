@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T04:32:02.012264+00:00",
-  "total_talks": 3,
+  "last_updated": "2026-12-18T03:50:22.652251+00:00",
+  "total_talks": 5,
   "talks": [
     {
       "title": "The Dialogue Series: Lunch and Learn – Social Impact Careers",
@@ -15,6 +15,42 @@
       "link": "https://web.socsc.hku.hk/event/the-dialogue-series-lunch-and-learn-social-impact-careers/"
     },
     {
+      "title": "SOCIOLOGY@CUHK Seminar Series “Disciplining through Legal Uncertainty: Secularism, Coloniality and Gender in the Everyday Lives of Muslim Women in France and Switzerland” by Prof. Eléonore Lépinard, The University of Lausanne",
+      "institution": "CUHK",
+      "department": "Department of Sociology",
+      "date": "12 January 2027 (Tuesday), 1645 - 18:15 pm",
+      "speaker": "Prof. Eléonore Lépinard",
+      "description": "Full professor of gender studies, The University of Lausanne",
+      "disciplines": [
+        "Sociology"
+      ],
+      "link": "https://www.soc.cuhk.edu.hk/event/jan-12-sociologycuhk-seminar-series-disciplining-through-legal-uncertainty-secularism-coloniality-and-gender-in-the-everyday-lives-of-muslim-women-in-france-and-switzerland-by-prof-eleonore/"
+    },
+    {
+      "title": "SOCIOLOGY@CUHK Seminar Series “Creativity and Gender in East Asia: The Confidence Gap in Students’ Creative Abilities” by Hyunjoon PARK, University of Pennsylvania",
+      "institution": "CUHK",
+      "department": "Department of Sociology",
+      "date": "12 January 2027 (Tuesday), 1430 - 16:00 pm",
+      "speaker": "Prof. Hyunjoon PARK",
+      "description": "Korea Foundation Professor of Sociology, University of Pennsylvania",
+      "disciplines": [
+        "Sociology"
+      ],
+      "link": "https://www.soc.cuhk.edu.hk/event/jan-12-sociologycuhk-seminar-series-creativity-and-gender-in-east-asia-the-confidence-gap-in-students-creative-abilities-by-hyunjoon-park-university-of-pennsylvania/"
+    },
+    {
+      "title": "SOCIOLOGY@CUHK Seminar Series “Studying Globalization in Context: From the Sociology of Knowledge to Digital Humanities” by Prof. Grégoire MALLARD, Geneva Graduate Institute of International and Development Studies",
+      "institution": "CUHK",
+      "department": "Department of Sociology",
+      "date": "11 January 2027 (Monday), 1100 - 12:30 pm",
+      "speaker": "Prof. Grégoire MALLARD",
+      "description": "Professor in the Department of Anthropology and Sociology, Geneva Graduate Institute of International and Development Studies",
+      "disciplines": [
+        "Sociology"
+      ],
+      "link": "https://www.soc.cuhk.edu.hk/event/jan-11-sociologycuhk-seminar-series-studying-globalization-in-context-from-the-sociology-of-knowledge-to-digital-humanities-by-prof-gregoire-mallard-geneva-graduate-institute-of-internationa/"
+    },
+    {
       "title": "[CSSL@CUHK Webinar] Is AI Eating Computational Social Science?",
       "institution": "CUHK",
       "department": "Department of Sociology",
@@ -26,18 +62,6 @@
         "Interdisciplinary/Computational Social Science"
       ],
       "link": "https://www.soc.cuhk.edu.hk/event/dec-16-csslcuhk-webinar-is-ai-eating-computational-social-science/"
-    },
-    {
-      "title": "Department of Social Sciences and Policy Studies Departmental Research Seminar",
-      "institution": "EdUHK",
-      "department": "Department of Social Sciences and Policy Studies",
-      "date": "14 December 2026, 10:30 -12:00",
-      "speaker": "",
-      "description": "Venue: B2-1/F-37",
-      "disciplines": [
-        "Political Science & Public Admin"
-      ],
-      "link": "https://www.eduhk.hk/ssps/news-events/events/department-social-sciences-and-policy-studies-departmental-research-seminar"
     }
   ]
 }
