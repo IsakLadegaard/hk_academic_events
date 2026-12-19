@@ -1,18 +1,19 @@
 {
-  "last_updated": "2026-12-18T03:50:22.652251+00:00",
+  "last_updated": "2026-12-19T03:44:19.312750+00:00",
   "total_talks": 5,
   "talks": [
     {
-      "title": "The Dialogue Series: Lunch and Learn – Social Impact Careers",
+      "title": "Forum on Public Governance in the New Era",
       "institution": "HKU",
       "department": "Faculty of Social Sciences",
-      "date": "15 December, 2026, 12:45pm - 2:00pm",
-      "speaker": "Ms. Vivian Seo; Ms. Patricia Yuen",
-      "description": "Ms. Vivian Seo (Executive Director, Foundation for Shared Impact (FSI)); Ms. Patricia Yuen (Head of Communications and Development, Love 21 Foundation)",
+      "date": "January 12, 2027, 2:00 - 4:30pm",
+      "speaker": "Ms. Tsui Sheung Yee, Sally; Professor Kwan Nok Chan; Professor Peng Wang",
+      "description": "Ms. Tsui Sheung Yee, Sally (Assistant Commissioner of Police (Service Quality),, Hong Kong Police Force); Professor Kwan Nok Chan (Assistant Dean (Undergraduate Education),, Faculty of Social Sciences;, Associate Professor, Department of Politics and Public Administration,, The University of Hong Kong); Professor Peng Wang (Associate Professor, Department of Sociology,, The University of Hong Kong)",
       "disciplines": [
-        "Media & Communication"
+        "Sociology",
+        "Political Science & Public Admin"
       ],
-      "link": "https://web.socsc.hku.hk/event/the-dialogue-series-lunch-and-learn-social-impact-careers/"
+      "link": "https://web.socsc.hku.hk/event/fopgne/"
     },
     {
       "title": "SOCIOLOGY@CUHK Seminar Series “Disciplining through Legal Uncertainty: Secularism, Coloniality and Gender in the Everyday Lives of Muslim Women in France and Switzerland” by Prof. Eléonore Lépinard, The University of Lausanne",
