@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T03:44:19.312750+00:00",
-  "total_talks": 5,
+  "last_updated": "2026-12-20T03:28:21.178810+00:00",
+  "total_talks": 4,
   "talks": [
     {
       "title": "Forum on Public Governance in the New Era",
@@ -50,19 +50,6 @@
         "Sociology"
       ],
       "link": "https://www.soc.cuhk.edu.hk/event/jan-11-sociologycuhk-seminar-series-studying-globalization-in-context-from-the-sociology-of-knowledge-to-digital-humanities-by-prof-gregoire-mallard-geneva-graduate-institute-of-internationa/"
-    },
-    {
-      "title": "[CSSL@CUHK Webinar] Is AI Eating Computational Social Science?",
-      "institution": "CUHK",
-      "department": "Department of Sociology",
-      "date": "16 December 2026 (Wednesday), 0930 - 11:00 am",
-      "speaker": "Prof. Cuihua (Cindy) SHEN",
-      "description": "Professor, Department of Communication, University of California, Davis",
-      "disciplines": [
-        "Media & Communication",
-        "Interdisciplinary/Computational Social Science"
-      ],
-      "link": "https://www.soc.cuhk.edu.hk/event/dec-16-csslcuhk-webinar-is-ai-eating-computational-social-science/"
     }
   ]
 }
