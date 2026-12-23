@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T05:25:21.394976+00:00",
-  "total_talks": 4,
+  "last_updated": "2026-12-23T04:41:53.337139+00:00",
+  "total_talks": 5,
   "talks": [
     {
       "title": "Forum on Public Governance in the New Era",
@@ -14,6 +14,19 @@
         "Political Science & Public Admin"
       ],
       "link": "https://web.socsc.hku.hk/event/fopgne/"
+    },
+    {
+      "title": "SOCIOLOGY@CUHK Webinar Series “Wired for connection: Neuroplasticity, epigenetics, and the social network foundations of health” by Prof. Brea L. PERRY, Indiana University",
+      "institution": "CUHK",
+      "department": "Department of Sociology",
+      "date": "19 January 2027 (Tuesday), 0900 - 10:30 am",
+      "speaker": "Prof. Brea L. PERRY",
+      "description": "Allen D. and Polly S. Grimshaw Professor in the Department of Sociology and Director of the Irsay Institute for Sociomedical Sciences Research, Indiana University",
+      "disciplines": [
+        "Sociology",
+        "Geography & Urban Planning"
+      ],
+      "link": "https://www.soc.cuhk.edu.hk/event/jan-19-sociologycuhk-webinar-series-wired-for-connection-neuroplasticity-epigenetics-and-the-social-network-foundations-of-health-by-prof-brea-l-perry-indiana-university/"
     },
     {
       "title": "SOCIOLOGY@CUHK Seminar Series “Disciplining through Legal Uncertainty: Secularism, Coloniality and Gender in the Everyday Lives of Muslim Women in France and Switzerland” by Prof. Eléonore Lépinard, The University of Lausanne",
