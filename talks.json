@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T04:53:40.375566+00:00",
-  "total_talks": 5,
+  "last_updated": "2027-01-01T05:09:23.575087+00:00",
+  "total_talks": 8,
   "talks": [
     {
       "title": "Forum on Public Governance in the New Era",
@@ -14,6 +14,42 @@
         "Political Science & Public Admin"
       ],
       "link": "https://web.socsc.hku.hk/event/fopgne/"
+    },
+    {
+      "title": "AI & Humans – Shaping the Future | International Academic Conference",
+      "institution": "HKU",
+      "department": "Faculty of Social Sciences",
+      "date": "August 15-16, 2026, 9:00 am - 6:00pm",
+      "speaker": "",
+      "description": "Venue: Tsinghua University Southeast Asia Center, Bali, Indonesia",
+      "disciplines": [
+        "General Social Science"
+      ],
+      "link": "https://web.socsc.hku.hk/event/ai-humans-shaping-the-future-international-academic-conference/"
+    },
+    {
+      "title": "Summer Bootcamp-Next Station: Social Innovation for Inclusion",
+      "institution": "HKU",
+      "department": "Faculty of Social Sciences",
+      "date": "July 18-19 & 25, 2026, 10:00am - 5:00pm",
+      "speaker": "",
+      "description": "Venue: Social Sciences Function Room, 11/F, The Jockey Club Tower, Centennial Campus",
+      "disciplines": [
+        "General Social Science"
+      ],
+      "link": "https://web.socsc.hku.hk/event/svl-summerbootcamp/"
+    },
+    {
+      "title": "［4月14日］香港大學人口研究中心研討會系列：「香港人口議題研討會：實例與政策」",
+      "institution": "HKU",
+      "department": "Faculty of Social Sciences",
+      "date": "4月14日, 下午2時至5時",
+      "speaker": "歡迎辭：; 歡迎辭：; 講者：; 講者：; 講者：; 主持人：; 講者：; 講者：; 講者：; 主持人：; 講者：; 講者：; 講者：; 主持人：",
+      "description": "歡迎辭： (文鳴 教授, 講座教授（人口科學及社會學）, 香港大學社會科學學院院長); 歡迎辭： (李正儀 博士, 團結香港基金總裁); 講者： (管浩鳴 法政牧師, 香港特別行政區立法會議員, 香港聖公會大主教事工發展顧問); 講者： (李夏茵 醫生, 醫院管理局行政總裁); 講者： (林一星 教授, 香港大學梁顯利基金社會工作及社會行政學教授); 主持人： (周嘉俊 先生, 團結香港基金助理研究總監兼醫療及社會創新研究主管); 講者： (林振昇 議員, 香港特別行政區立法會議員, 港九勞工社團聯會主席); 講者： (方偉晶 教授, 講座教授（社會學）, 香港大學社會科學學院副院長（研究生教育）, 香港大學人口研究中心總監); 講者： (駱勇 先生, 香港優才及專才協會創會主席, 香港人才集團董事長, 香港特區政府人力資源規劃委員會非官方委員); 主持人： (水志偉 先生, 團結香港基金副總裁兼公共政策研究院執行總監); 講者： (林琳 議員, 香港特別行政區立法會議員, 中國聯合國協會理事); 講者： (張淑鳳 女士, 香港青年協會督導主任); 講者： (貝斯圖 教授（Professor Stuart Gietel-Basten）, 香港科技大學社會科學及公共政策學部教授); 主持人： (陳肇始 教授, 香港大學校長辦公室資深顧問及香港大學基層醫療教研中心總監, 前香港特別行政區政府食物及衛生局局長)",
+      "disciplines": [
+        "General Social Science"
+      ],
+      "link": "https://web.socsc.hku.hk/event/rhps-ohs/"
     },
     {
       "title": "SOCIOLOGY@CUHK Webinar Series “Wired for connection: Neuroplasticity, epigenetics, and the social network foundations of health” by Prof. Brea L. PERRY, Indiana University",
